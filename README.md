@@ -15,7 +15,7 @@
 
 <div align="center">
 
-Cyber Security Professional from India focused on **Penetration Testing**, **Bug Hunting**, and **CTF**.
+Cyber Security Professional from India focused on **Penetration Testing**, **Bug Hunting**, and **CTFs**.
 
 </div>
 
